@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Card | CardCraft</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="logo">CardCraft<span>.</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a class="active" href="create.html">Create Card</a>
+        <a href="templates.html">Templates</a>
+        <a href="preview.html">Preview</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<main class="section">
+    <h1 class="section-title">Create Your Business Card</h1>
+    <p class="center-text">Fill in your details to generate your card.</p>
+
+    <form id="cardForm" class="form-container">
+
+        <label for="name">Full Name *</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+
+        <label for="job">Profession / Job Title *</label>
+        <input type="text" id="job" placeholder="e.g. Web Developer" required>
+
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" placeholder="example@gmail.com" required>
+
+        <label for="phone">Phone Number *</label>
+        <input type="tel" id="phone" placeholder="Enter phone number" required>
+
+        <label for="website">Website</label>
+        <input type="text" id="website" placeholder="www.example.com">
+
+        <label for="address">Address</label>
+        <textarea id="address" placeholder="Enter your address"></textarea>
+
+        <label for="tagline">Tagline</label>
+        <input type="text" id="tagline" placeholder="Your personal tagline">
+
+        <label for="template">Select Card Template</label>
+        <select id="template">
+            <option value="classic">Classic</option>
+            <option value="modern">Modern</option>
+            <option value="creative">Creative</option>
+        </select>
+
+        <button type="submit" class="btn">Generate Card</button>
+        <p id="formMessage" class="message" aria-live="polite"></p>
+
+    </form>
+</main>
+
+<footer>
+    <p>© 2026 CardCraft</p>
+</footer>
+
+</body>
+</html>

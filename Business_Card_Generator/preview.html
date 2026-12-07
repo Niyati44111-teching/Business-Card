@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preview | CardCraft</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="logo">CardCraft<span>.</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="create.html">Create Card</a>
+        <a href="templates.html">Templates</a>
+        <a class="active" href="preview.html">Preview</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<main class="section">
+    <h1 class="section-title">Business Card Preview</h1>
+    <p class="center-text">Your card is ready to preview and print.</p>
+
+    <section class="preview-container">
+        <article id="businessCard" class="business-card classic">
+            <div class="card-logo">CC</div>
+            <div class="card-content">
+                <h2 id="previewName">Your Name</h2>
+                <p id="previewJob">Your Profession</p>
+                <p id="previewTagline"></p>
+                <hr>
+                <p id="previewEmail">Email</p>
+                <p id="previewPhone">Phone</p>
+                <p id="previewWebsite">Website</p>
+                <p id="previewAddress">Address</p>
+            </div>
+        </article>
+
+        <div class="preview-buttons">
+            <button class="btn" onclick="printCard()">Print Card</button>
+            <a class="btn btn-outline" href="create.html">Edit Details</a>
+            <button class="btn btn-outline" onclick="clearCard()">Reset</button>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 CardCraft</p>
+</footer>
+
+</body>
+</html>

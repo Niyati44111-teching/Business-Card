@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Templates | CardCraft</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="logo">CardCraft<span>.</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="create.html">Create Card</a>
+        <a class="active" href="templates.html">Templates</a>
+        <a href="preview.html">Preview</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<main class="section">
+    <h1 class="section-title">Choose Your Template</h1>
+    <p class="center-text">Select a design and use it for your business card.</p>
+
+    <section class="template-grid">
+
+        <article class="template-box">
+            <div class="mini-card classic">
+                <h2>Your Name</h2>
+                <p>Professional</p>
+                <hr>
+                <p>email@example.com</p>
+            </div>
+            <h3>Classic</h3>
+            <p>Elegant and simple design.</p>
+            <button class="btn" onclick="selectTemplate('classic')">
+                Select Classic
+            </button>
+        </article>
+
+        <article class="template-box">
+            <div class="mini-card modern">
+                <h2>Your Name</h2>
+                <p>Professional</p>
+                <hr>
+                <p>email@example.com</p>
+            </div>
+            <h3>Modern</h3>
+            <p>Minimal and contemporary design.</p>
+            <button class="btn" onclick="selectTemplate('modern')">
+                Select Modern
+            </button>
+        </article>
+
+        <article class="template-box">
+            <div class="mini-card creative">
+                <h2>Your Name</h2>
+                <p>Professional</p>
+                <hr>
+                <p>email@example.com</p>
+            </div>
+            <h3>Creative</h3>
+            <p>Colorful and creative design.</p>
+            <button class="btn" onclick="selectTemplate('creative')">
+                Select Creative
+            </button>
+        </article>
+
+    </section>
+
+    <section class="xml-section">
+        <h2>Template Data from XML</h2>
+        <p>Click the button to load the template information from the XML file.</p>
+        <button class="btn" onclick="loadXML()">Load XML Data</button>
+        <div id="xmlData" class="xml-data"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 CardCraft</p>
+</footer>
+
+</body>
+</html>

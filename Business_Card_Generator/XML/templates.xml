@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<businessCardTemplates>
+
+    <template>
+        <id>1</id>
+        <name>Classic</name>
+        <description>Simple, elegant and professional design.</description>
+        <color>Dark Navy</color>
+    </template>
+
+    <template>
+        <id>2</id>
+        <name>Modern</name>
+        <description>Gradient design with modern styling.</description>
+        <color>Purple and Teal</color>
+    </template>
+
+    <template>
+        <id>3</id>
+        <name>Creative</name>
+        <description>Creative design with warm colors.</description>
+        <color>Orange and Cream</color>
+    </template>
+
+</businessCardTemplates>
